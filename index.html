@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema de Préstamo de Libros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Sistema de Préstamo de Libros</h1>
+
+    <!-- BUSCADOR -->
+    <input type="text" id="search" placeholder="🔍 Buscar libro..." onkeyup="searchBooks()">
+
+    <div class="grid">
+
+        <!-- LIBROS -->
+        <div class="card">
+            <h2>Libros</h2>
+
+            <input type="text" id="title" placeholder="Título">
+            <input type="text" id="author" placeholder="Autor">
+            <button onclick="addBook()">Agregar</button>
+
+            <ul id="bookList"></ul>
+        </div>
+
+        <!-- USUARIOS -->
+        <div class="card">
+            <h2>Usuarios</h2>
+
+            <input type="text" id="userName" placeholder="Nombre">
+            <button onclick="addUser()">Agregar</button>
+
+            <ul id="userList"></ul>
+        </div>
+
+        <!-- PRÉSTAMOS -->
+        <div class="card">
+            <h2>Préstamos</h2>
+
+            <select id="bookSelect"></select>
+            <select id="userSelect"></select>
+
+            <button onclick="createLoan()">Prestar</button>
+
+            <ul id="loanList"></ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
